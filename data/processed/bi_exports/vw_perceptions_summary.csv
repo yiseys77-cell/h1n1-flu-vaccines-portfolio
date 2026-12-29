@@ -1,0 +1,37 @@
+vaccine_type,dimension,rating_code,rating_label,respondents,uptake_pct
+H1N1,Perceived Effectiveness,-1,Missing,391,19.44
+H1N1,Perceived Effectiveness,1,1 - Not at all effective,886,4.74
+H1N1,Perceived Effectiveness,2,2 - Not very effective,1858,5.11
+H1N1,Perceived Effectiveness,3,3 - Don't know,4723,10.57
+H1N1,Perceived Effectiveness,4,4 - Somewhat effective,11683,17.64
+H1N1,Perceived Effectiveness,5,5 - Very effective,7166,40.48
+H1N1,Perceived Illness Risk,-1,Missing,388,22.16
+H1N1,Perceived Illness Risk,1,1 - Very low,8139,8.83
+H1N1,Perceived Illness Risk,2,2 - Somewhat low,9919,16.8
+H1N1,Perceived Illness Risk,3,3 - Don't know,1117,17.37
+H1N1,Perceived Illness Risk,4,4 - Somewhat high,5394,39.21
+H1N1,Perceived Illness Risk,5,5 - Very high,1750,51.09
+H1N1,Fear of Getting Sick from Vaccine,-1,Missing,395,20.51
+H1N1,Fear of Getting Sick from Vaccine,1,1 - Not at all worried,8998,20.46
+H1N1,Fear of Getting Sick from Vaccine,2,2 - Not very worried,9129,17.32
+H1N1,Fear of Getting Sick from Vaccine,3,3 - Don't know,148,8.11
+H1N1,Fear of Getting Sick from Vaccine,4,4 - Somewhat worried,5850,26.43
+H1N1,Fear of Getting Sick from Vaccine,5,5 - Very worried,2187,28.03
+Seasonal,Perceived Effectiveness,-1,Missing,462,38.31
+Seasonal,Perceived Effectiveness,1,1 - Not at all effective,1221,15.81
+Seasonal,Perceived Effectiveness,2,2 - Not very effective,2206,14.55
+Seasonal,Perceived Effectiveness,3,3 - Don't know,1216,27.96
+Seasonal,Perceived Effectiveness,4,4 - Somewhat effective,11629,37.63
+Seasonal,Perceived Effectiveness,5,5 - Very effective,9973,70.47
+Seasonal,Perceived Illness Risk,-1,Missing,514,39.11
+Seasonal,Perceived Illness Risk,1,1 - Very low,5974,20.94
+Seasonal,Perceived Illness Risk,2,2 - Somewhat low,8954,37.31
+Seasonal,Perceived Illness Risk,3,3 - Don't know,677,55.69
+Seasonal,Perceived Illness Risk,4,4 - Somewhat high,7630,66.34
+Seasonal,Perceived Illness Risk,5,5 - Very high,2958,74.48
+Seasonal,Fear of Getting Sick from Vaccine,-1,Missing,537,36.5
+Seasonal,Fear of Getting Sick from Vaccine,1,1 - Not at all worried,11870,51.29
+Seasonal,Fear of Getting Sick from Vaccine,2,2 - Not very worried,7633,42.47
+Seasonal,Fear of Getting Sick from Vaccine,3,3 - Don't know,94,18.09
+Seasonal,Fear of Getting Sick from Vaccine,4,4 - Somewhat worried,4852,45.96
+Seasonal,Fear of Getting Sick from Vaccine,5,5 - Very worried,1721,38.47

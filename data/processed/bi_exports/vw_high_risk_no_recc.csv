@@ -1,0 +1,26 @@
+risk_profile,age_group,respondents,no_h1n1_recc_n,no_h1n1_recc_pct_known,no_seas_recc_n,no_seas_recc_pct_known,h1n1_uptake_pct,seasonal_uptake_pct
+Chronic Condition & Infant <6m,18 - 34 Years,113,60,57.69,55,52.88,33.63,42.48
+Chronic Condition & Infant <6m,35 - 44 Years,71,29,45.31,28,43.75,45.07,53.52
+Chronic Condition & Infant <6m,45 - 54 Years,123,72,63.16,53,46.49,32.52,52.03
+Chronic Condition & Infant <6m,55 - 64 Years,143,84,62.22,66,48.89,36.36,67.83
+Chronic Condition & Infant <6m,65+ Years,145,96,70.07,72,52.55,29.66,76.55
+Chronic Condition Only,18 - 34 Years,683,447,69.95,435,68.08,24.74,36.75
+Chronic Condition Only,35 - 44 Years,634,400,67.34,350,58.92,24.92,45.58
+Chronic Condition Only,45 - 54 Years,1184,746,66.43,597,53.16,25.34,51.77
+Chronic Condition Only,55 - 64 Years,1609,964,64.48,707,47.29,30.27,60.91
+Chronic Condition Only,65+ Years,2585,1667,70.55,1085,45.92,26.65,73.85
+Infant <6m Only,18 - 34 Years,563,330,62.26,345,65.09,30.02,35.35
+Infant <6m Only,35 - 44 Years,263,166,66.94,169,68.15,30.04,39.54
+Infant <6m Only,45 - 54 Years,266,180,72.58,165,66.53,27.07,48.87
+Infant <6m Only,55 - 64 Years,281,190,73.08,169,65.0,32.03,53.74
+Infant <6m Only,65+ Years,170,133,82.61,102,63.35,21.76,60.0
+Neither Risk Factor,18 - 34 Years,3617,2773,82.85,2696,80.55,16.01,25.46
+Neither Risk Factor,35 - 44 Years,2710,2063,82.13,1939,77.19,17.16,33.69
+Neither Risk Factor,45 - 54 Years,3478,2735,85.02,2564,79.7,16.47,35.57
+Neither Risk Factor,55 - 64 Years,3358,2580,83.39,2221,71.78,20.4,45.92
+Neither Risk Factor,65+ Years,3695,2773,82.48,2063,61.36,19.7,63.3
+Unknown Risk Status,18 - 34 Years,239,156,80.83,144,74.61,15.06,27.2
+Unknown Risk Status,35 - 44 Years,170,105,80.77,98,75.38,15.88,30.0
+Unknown Risk Status,45 - 54 Years,187,130,88.44,119,80.95,18.72,31.02
+Unknown Risk Status,55 - 64 Years,172,101,74.81,95,70.37,21.51,43.02
+Unknown Risk Status,65+ Years,248,159,81.54,116,59.49,21.77,60.08

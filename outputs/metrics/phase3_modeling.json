@@ -1,0 +1,1220 @@
+{
+  "h1n1_vaccine": {
+    "target": "h1n1_vaccine",
+    "train_n": 21365,
+    "test_n": 5342,
+    "train_pos_rate_pct": 21.25,
+    "test_pos_rate_pct": 21.25,
+    "opinion_encoding_ablation": {
+      "ordinal": {
+        "cv_roc_auc_mean": 0.8622,
+        "cv_pr_auc_mean": 0.6771
+      },
+      "onehot": {
+        "cv_roc_auc_mean": 0.8643,
+        "cv_pr_auc_mean": 0.6817
+      }
+    },
+    "models": [
+      {
+        "model": "Dummy (Majority)",
+        "cv_roc_auc_mean": 0.5,
+        "cv_roc_auc_std": 0.0,
+        "cv_pr_auc_mean": 0.2125,
+        "test_roc_auc": 0.5,
+        "test_roc_auc_ci95": [
+          0.5,
+          0.5
+        ],
+        "test_pr_auc": 0.2125,
+        "test_pr_auc_ci95": [
+          0.2125,
+          0.2125
+        ],
+        "test_accuracy_050": 0.7875,
+        "test_precision_050": 0.0,
+        "test_recall_050": 0.0,
+        "test_f1_050": 0.0,
+        "tuned_threshold": 0.5,
+        "test_precision_tuned": 0.0,
+        "test_recall_tuned": 0.0,
+        "test_f1_tuned": 0.0,
+        "brier_score": 0.2125,
+        "log_loss": 7.6581,
+        "train_time_s": 0.81
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_roc_auc_mean": 0.8644,
+        "cv_roc_auc_std": 0.0063,
+        "cv_pr_auc_mean": 0.6826,
+        "test_roc_auc": 0.8566,
+        "test_roc_auc_ci95": [
+          0.8426,
+          0.8687
+        ],
+        "test_pr_auc": 0.6769,
+        "test_pr_auc_ci95": [
+          0.6495,
+          0.7062
+        ],
+        "test_accuracy_050": 0.8523,
+        "test_precision_050": 0.7173,
+        "test_recall_050": 0.5031,
+        "test_f1_050": 0.5914,
+        "tuned_threshold": 0.295,
+        "test_precision_tuned": 0.5746,
+        "test_recall_tuned": 0.6784,
+        "test_f1_tuned": 0.6222,
+        "brier_score": 0.1096,
+        "log_loss": 0.3575,
+        "train_time_s": 5.61
+      },
+      {
+        "model": "LR (Balanced)",
+        "cv_roc_auc_mean": 0.8646,
+        "cv_roc_auc_std": 0.006,
+        "cv_pr_auc_mean": 0.6781,
+        "test_roc_auc": 0.8572,
+        "test_roc_auc_ci95": [
+          0.8432,
+          0.8694
+        ],
+        "test_pr_auc": 0.6723,
+        "test_pr_auc_ci95": [
+          0.6443,
+          0.7009
+        ],
+        "test_accuracy_050": 0.7849,
+        "test_precision_050": 0.496,
+        "test_recall_050": 0.7639,
+        "test_f1_050": 0.6015,
+        "tuned_threshold": 0.636,
+        "test_precision_tuned": 0.5957,
+        "test_recall_tuned": 0.6581,
+        "test_f1_tuned": 0.6254,
+        "brier_score": 0.1497,
+        "log_loss": 0.4648,
+        "train_time_s": 5.83
+      },
+      {
+        "model": "Random Forest",
+        "cv_roc_auc_mean": 0.8625,
+        "cv_roc_auc_std": 0.0051,
+        "cv_pr_auc_mean": 0.6845,
+        "test_roc_auc": 0.8554,
+        "test_roc_auc_ci95": [
+          0.8419,
+          0.8676
+        ],
+        "test_pr_auc": 0.6727,
+        "test_pr_auc_ci95": [
+          0.6433,
+          0.7002
+        ],
+        "test_accuracy_050": 0.8487,
+        "test_precision_050": 0.7935,
+        "test_recall_050": 0.3894,
+        "test_f1_050": 0.5225,
+        "tuned_threshold": 0.315,
+        "test_precision_tuned": 0.5899,
+        "test_recall_tuned": 0.6476,
+        "test_f1_tuned": 0.6174,
+        "brier_score": 0.1127,
+        "log_loss": 0.3668,
+        "train_time_s": 19.34
+      },
+      {
+        "model": "Gradient Boosting",
+        "cv_roc_auc_mean": 0.8645,
+        "cv_roc_auc_std": 0.0047,
+        "cv_pr_auc_mean": 0.6853,
+        "test_roc_auc": 0.8564,
+        "test_roc_auc_ci95": [
+          0.8428,
+          0.8684
+        ],
+        "test_pr_auc": 0.6739,
+        "test_pr_auc_ci95": [
+          0.6447,
+          0.7023
+        ],
+        "test_accuracy_050": 0.851,
+        "test_precision_050": 0.7287,
+        "test_recall_050": 0.4758,
+        "test_f1_050": 0.5757,
+        "tuned_threshold": 0.3,
+        "test_precision_tuned": 0.5898,
+        "test_recall_tuned": 0.6599,
+        "test_f1_tuned": 0.6229,
+        "brier_score": 0.1099,
+        "log_loss": 0.3581,
+        "train_time_s": 59.07
+      },
+      {
+        "model": "HistGradientBoosting",
+        "cv_roc_auc_mean": 0.8684,
+        "cv_roc_auc_std": 0.0042,
+        "cv_pr_auc_mean": 0.6909,
+        "test_roc_auc": 0.8635,
+        "test_roc_auc_ci95": [
+          0.85,
+          0.875
+        ],
+        "test_pr_auc": 0.6934,
+        "test_pr_auc_ci95": [
+          0.666,
+          0.72
+        ],
+        "test_accuracy_050": 0.8529,
+        "test_precision_050": 0.7234,
+        "test_recall_050": 0.4978,
+        "test_f1_050": 0.5898,
+        "tuned_threshold": 0.296,
+        "test_precision_tuned": 0.5914,
+        "test_recall_tuned": 0.6784,
+        "test_f1_tuned": 0.6319,
+        "brier_score": 0.1066,
+        "log_loss": 0.3479,
+        "train_time_s": 22.37
+      }
+    ],
+    "best_model": "HistGradientBoosting",
+    "best_tuned_threshold": 0.296,
+    "confusion_matrix_050": [
+      [
+        3991,
+        216
+      ],
+      [
+        570,
+        565
+      ]
+    ],
+    "confusion_matrix_tuned": [
+      [
+        3676,
+        531
+      ],
+      [
+        365,
+        770
+      ]
+    ],
+    "top_permutation_importance": [
+      {
+        "feature": "doctor_recc_h1n1",
+        "importance_mean": 0.0852,
+        "importance_std": 0.0029
+      },
+      {
+        "feature": "health_insurance",
+        "importance_mean": 0.0586,
+        "importance_std": 0.0048
+      },
+      {
+        "feature": "opinion_h1n1_risk",
+        "importance_mean": 0.0322,
+        "importance_std": 0.002
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective",
+        "importance_mean": 0.0282,
+        "importance_std": 0.0023
+      },
+      {
+        "feature": "doctor_recc_seasonal",
+        "importance_mean": 0.005,
+        "importance_std": 0.0014
+      },
+      {
+        "feature": "opinion_seas_risk",
+        "importance_mean": 0.0043,
+        "importance_std": 0.0006
+      },
+      {
+        "feature": "health_worker",
+        "importance_mean": 0.0041,
+        "importance_std": 0.001
+      },
+      {
+        "feature": "employment_industry",
+        "importance_mean": 0.0037,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "age_group",
+        "importance_mean": 0.0032,
+        "importance_std": 0.0002
+      },
+      {
+        "feature": "education",
+        "importance_mean": 0.0015,
+        "importance_std": 0.0002
+      },
+      {
+        "feature": "sex",
+        "importance_mean": 0.0015,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "opinion_h1n1_sick_from_vacc",
+        "importance_mean": 0.0014,
+        "importance_std": 0.0006
+      },
+      {
+        "feature": "h1n1_concern",
+        "importance_mean": 0.0011,
+        "importance_std": 0.0003
+      },
+      {
+        "feature": "opinion_seas_vacc_effective",
+        "importance_mean": 0.001,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "h1n1_knowledge",
+        "importance_mean": 0.001,
+        "importance_std": 0.0006
+      }
+    ],
+    "lr_top_positive_odds_ratios": [
+      {
+        "feature": "doctor_recc_h1n1",
+        "coef": 1.9072,
+        "odds_ratio": 6.734
+      },
+      {
+        "feature": "employment_industry_haxffmxo",
+        "coef": 1.1866,
+        "odds_ratio": 3.276
+      },
+      {
+        "feature": "employment_occupation_dcjcmpih",
+        "coef": 1.1866,
+        "odds_ratio": 3.276
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_5",
+        "coef": 0.9413,
+        "odds_ratio": 2.563
+      },
+      {
+        "feature": "missingindicator_behavioral_antiviral_meds",
+        "coef": 0.8684,
+        "odds_ratio": 2.383
+      },
+      {
+        "feature": "health_insurance",
+        "coef": 0.8166,
+        "odds_ratio": 2.263
+      },
+      {
+        "feature": "health_worker",
+        "coef": 0.7785,
+        "odds_ratio": 2.178
+      },
+      {
+        "feature": "opinion_h1n1_risk_5",
+        "coef": 0.6551,
+        "odds_ratio": 1.925
+      },
+      {
+        "feature": "employment_occupation_dlvbwzss",
+        "coef": 0.4732,
+        "odds_ratio": 1.605
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_Missing",
+        "coef": 0.361,
+        "odds_ratio": 1.435
+      }
+    ],
+    "lr_top_negative_odds_ratios": [
+      {
+        "feature": "missingindicator_health_insurance",
+        "coef": -1.7076,
+        "odds_ratio": 0.181
+      },
+      {
+        "feature": "opinion_h1n1_risk_1",
+        "coef": -1.059,
+        "odds_ratio": 0.347
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_2",
+        "coef": -0.9156,
+        "odds_ratio": 0.4
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_1",
+        "coef": -0.6219,
+        "odds_ratio": 0.537
+      },
+      {
+        "feature": "employment_occupation_tfqavkke",
+        "coef": -0.6013,
+        "odds_ratio": 0.548
+      },
+      {
+        "feature": "employment_occupation_qxajmpny",
+        "coef": -0.5549,
+        "odds_ratio": 0.574
+      },
+      {
+        "feature": "doctor_recc_seasonal",
+        "coef": -0.5117,
+        "odds_ratio": 0.599
+      },
+      {
+        "feature": "opinion_h1n1_sick_from_vacc_3",
+        "coef": -0.4969,
+        "odds_ratio": 0.608
+      }
+    ],
+    "error_slices": {
+      "age_group": [
+        {
+          "group": "18 - 34 Years",
+          "n": 1058,
+          "actual_rate_pct": 18.81,
+          "roc_auc": 0.8327,
+          "fn_rate_pct": 37.69,
+          "fp_rate_pct": 12.11,
+          "fn_count": 75,
+          "fp_count": 104
+        },
+        {
+          "group": "35 - 44 Years",
+          "n": 771,
+          "actual_rate_pct": 19.07,
+          "roc_auc": 0.8715,
+          "fn_rate_pct": 29.25,
+          "fp_rate_pct": 12.5,
+          "fn_count": 43,
+          "fp_count": 78
+        },
+        {
+          "group": "45 - 54 Years",
+          "n": 1035,
+          "actual_rate_pct": 19.81,
+          "roc_auc": 0.8772,
+          "fn_rate_pct": 28.78,
+          "fp_rate_pct": 11.69,
+          "fn_count": 59,
+          "fp_count": 97
+        },
+        {
+          "group": "55 - 64 Years",
+          "n": 1065,
+          "actual_rate_pct": 25.26,
+          "roc_auc": 0.8943,
+          "fn_rate_pct": 26.77,
+          "fp_rate_pct": 12.31,
+          "fn_count": 72,
+          "fp_count": 98
+        },
+        {
+          "group": "65+ Years",
+          "n": 1413,
+          "actual_rate_pct": 22.29,
+          "roc_auc": 0.8417,
+          "fn_rate_pct": 36.83,
+          "fp_rate_pct": 14.03,
+          "fn_count": 116,
+          "fp_count": 154
+        }
+      ],
+      "health_insurance_label": [
+        {
+          "group": "Insured",
+          "n": 2599,
+          "actual_rate_pct": 30.9,
+          "roc_auc": 0.859,
+          "fn_rate_pct": 23.16,
+          "fp_rate_pct": 20.71,
+          "fn_count": 186,
+          "fp_count": 372
+        },
+        {
+          "group": "Uninsured",
+          "n": 318,
+          "actual_rate_pct": 15.72,
+          "roc_auc": 0.8035,
+          "fn_rate_pct": 50.0,
+          "fp_rate_pct": 8.96,
+          "fn_count": 25,
+          "fp_count": 24
+        },
+        {
+          "group": "Unknown",
+          "n": 2425,
+          "actual_rate_pct": 11.63,
+          "roc_auc": 0.8267,
+          "fn_rate_pct": 54.61,
+          "fp_rate_pct": 6.3,
+          "fn_count": 154,
+          "fp_count": 135
+        }
+      ],
+      "doc_recc_label": [
+        {
+          "group": "Missing",
+          "n": 429,
+          "actual_rate_pct": 7.93,
+          "roc_auc": 0.8579,
+          "fn_rate_pct": 76.47,
+          "fp_rate_pct": 2.03,
+          "fn_count": 26,
+          "fp_count": 8
+        },
+        {
+          "group": "Not Recommended",
+          "n": 3810,
+          "actual_rate_pct": 12.97,
+          "roc_auc": 0.8042,
+          "fn_rate_pct": 55.26,
+          "fp_rate_pct": 7.09,
+          "fn_count": 273,
+          "fp_count": 235
+        },
+        {
+          "group": "Recommended",
+          "n": 1103,
+          "actual_rate_pct": 55.03,
+          "roc_auc": 0.7909,
+          "fn_rate_pct": 10.87,
+          "fp_rate_pct": 58.06,
+          "fn_count": 66,
+          "fp_count": 288
+        }
+      ],
+      "income_poverty_label": [
+        {
+          "group": "<= $75,000, Above Poverty",
+          "n": 2546,
+          "actual_rate_pct": 20.54,
+          "roc_auc": 0.8708,
+          "fn_rate_pct": 32.12,
+          "fp_rate_pct": 12.31,
+          "fn_count": 168,
+          "fp_count": 249
+        },
+        {
+          "group": "> $75,000",
+          "n": 1392,
+          "actual_rate_pct": 25.07,
+          "roc_auc": 0.8954,
+          "fn_rate_pct": 21.78,
+          "fp_rate_pct": 15.44,
+          "fn_count": 76,
+          "fp_count": 161
+        },
+        {
+          "group": "Below Poverty",
+          "n": 522,
+          "actual_rate_pct": 17.43,
+          "roc_auc": 0.785,
+          "fn_rate_pct": 48.35,
+          "fp_rate_pct": 11.14,
+          "fn_count": 44,
+          "fp_count": 48
+        },
+        {
+          "group": "Unknown",
+          "n": 882,
+          "actual_rate_pct": 19.5,
+          "roc_auc": 0.8122,
+          "fn_rate_pct": 44.77,
+          "fp_rate_pct": 10.28,
+          "fn_count": 77,
+          "fp_count": 73
+        }
+      ],
+      "race": [
+        {
+          "group": "Black",
+          "n": 430,
+          "actual_rate_pct": 12.79,
+          "roc_auc": 0.7919,
+          "fn_rate_pct": 58.18,
+          "fp_rate_pct": 10.4,
+          "fn_count": 32,
+          "fp_count": 39
+        },
+        {
+          "group": "Hispanic",
+          "n": 372,
+          "actual_rate_pct": 18.55,
+          "roc_auc": 0.8191,
+          "fn_rate_pct": 37.68,
+          "fp_rate_pct": 16.5,
+          "fn_count": 26,
+          "fp_count": 50
+        },
+        {
+          "group": "Other or Multiple",
+          "n": 306,
+          "actual_rate_pct": 26.47,
+          "roc_auc": 0.8219,
+          "fn_rate_pct": 38.27,
+          "fp_rate_pct": 11.56,
+          "fn_count": 31,
+          "fp_count": 26
+        },
+        {
+          "group": "White",
+          "n": 4234,
+          "actual_rate_pct": 21.97,
+          "roc_auc": 0.8739,
+          "fn_rate_pct": 29.68,
+          "fp_rate_pct": 12.59,
+          "fn_count": 276,
+          "fp_count": 416
+        }
+      ]
+    },
+    "error_profile": {
+      "TP": {
+        "n": 770,
+        "doc_recc_pct": 71.0,
+        "avg_eff": 4.56,
+        "avg_risk": 3.46,
+        "insured_missing_pct": 16.6
+      },
+      "FN": {
+        "n": 365,
+        "doc_recc_pct": 19.5,
+        "avg_eff": 3.89,
+        "avg_risk": 2.26,
+        "insured_missing_pct": 42.2
+      },
+      "FP": {
+        "n": 531,
+        "doc_recc_pct": 55.1,
+        "avg_eff": 4.42,
+        "avg_risk": 3.12,
+        "insured_missing_pct": 25.4
+      },
+      "TN": {
+        "n": 3676,
+        "doc_recc_pct": 6.3,
+        "avg_eff": 3.61,
+        "avg_risk": 2.0,
+        "insured_missing_pct": 54.6
+      }
+    }
+  },
+  "seasonal_vaccine": {
+    "target": "seasonal_vaccine",
+    "train_n": 21365,
+    "test_n": 5342,
+    "train_pos_rate_pct": 46.56,
+    "test_pos_rate_pct": 46.56,
+    "opinion_encoding_ablation": {
+      "ordinal": {
+        "cv_roc_auc_mean": 0.8544,
+        "cv_pr_auc_mean": 0.8337
+      },
+      "onehot": {
+        "cv_roc_auc_mean": 0.8583,
+        "cv_pr_auc_mean": 0.8374
+      }
+    },
+    "models": [
+      {
+        "model": "Dummy (Majority)",
+        "cv_roc_auc_mean": 0.5,
+        "cv_roc_auc_std": 0.0,
+        "cv_pr_auc_mean": 0.4656,
+        "test_roc_auc": 0.5,
+        "test_roc_auc_ci95": [
+          0.5,
+          0.5
+        ],
+        "test_pr_auc": 0.4656,
+        "test_pr_auc_ci95": [
+          0.4656,
+          0.4656
+        ],
+        "test_accuracy_050": 0.5344,
+        "test_precision_050": 0.0,
+        "test_recall_050": 0.0,
+        "test_f1_050": 0.0,
+        "tuned_threshold": 0.5,
+        "test_precision_tuned": 0.0,
+        "test_recall_tuned": 0.0,
+        "test_f1_tuned": 0.0,
+        "brier_score": 0.4656,
+        "log_loss": 16.7803,
+        "train_time_s": 1.03
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_roc_auc_mean": 0.8584,
+        "cv_roc_auc_std": 0.0033,
+        "cv_pr_auc_mean": 0.8375,
+        "test_roc_auc": 0.8614,
+        "test_roc_auc_ci95": [
+          0.8517,
+          0.8709
+        ],
+        "test_pr_auc": 0.8402,
+        "test_pr_auc_ci95": [
+          0.8247,
+          0.8545
+        ],
+        "test_accuracy_050": 0.7868,
+        "test_precision_050": 0.7883,
+        "test_recall_050": 0.7411,
+        "test_f1_050": 0.7639,
+        "tuned_threshold": 0.416,
+        "test_precision_tuned": 0.7484,
+        "test_recall_tuned": 0.8026,
+        "test_f1_tuned": 0.7745,
+        "brier_score": 0.15,
+        "log_loss": 0.4652,
+        "train_time_s": 6.98
+      },
+      {
+        "model": "LR (Balanced)",
+        "cv_roc_auc_mean": 0.8585,
+        "cv_roc_auc_std": 0.0034,
+        "cv_pr_auc_mean": 0.8374,
+        "test_roc_auc": 0.8615,
+        "test_roc_auc_ci95": [
+          0.8518,
+          0.871
+        ],
+        "test_pr_auc": 0.8403,
+        "test_pr_auc_ci95": [
+          0.8248,
+          0.8546
+        ],
+        "test_accuracy_050": 0.7851,
+        "test_precision_050": 0.772,
+        "test_recall_050": 0.764,
+        "test_f1_050": 0.768,
+        "tuned_threshold": 0.438,
+        "test_precision_tuned": 0.7433,
+        "test_recall_tuned": 0.8114,
+        "test_f1_tuned": 0.7759,
+        "brier_score": 0.1501,
+        "log_loss": 0.4657,
+        "train_time_s": 6.34
+      },
+      {
+        "model": "Random Forest",
+        "cv_roc_auc_mean": 0.8551,
+        "cv_roc_auc_std": 0.0034,
+        "cv_pr_auc_mean": 0.8341,
+        "test_roc_auc": 0.8574,
+        "test_roc_auc_ci95": [
+          0.8476,
+          0.8673
+        ],
+        "test_pr_auc": 0.833,
+        "test_pr_auc_ci95": [
+          0.8177,
+          0.8473
+        ],
+        "test_accuracy_050": 0.7817,
+        "test_precision_050": 0.7875,
+        "test_recall_050": 0.7274,
+        "test_f1_050": 0.7563,
+        "tuned_threshold": 0.43,
+        "test_precision_tuned": 0.7409,
+        "test_recall_tuned": 0.8162,
+        "test_f1_tuned": 0.7767,
+        "brier_score": 0.1566,
+        "log_loss": 0.4835,
+        "train_time_s": 18.06
+      },
+      {
+        "model": "Gradient Boosting",
+        "cv_roc_auc_mean": 0.858,
+        "cv_roc_auc_std": 0.0027,
+        "cv_pr_auc_mean": 0.8374,
+        "test_roc_auc": 0.8586,
+        "test_roc_auc_ci95": [
+          0.8485,
+          0.8686
+        ],
+        "test_pr_auc": 0.8379,
+        "test_pr_auc_ci95": [
+          0.8223,
+          0.8523
+        ],
+        "test_accuracy_050": 0.7785,
+        "test_precision_050": 0.777,
+        "test_recall_050": 0.7354,
+        "test_f1_050": 0.7556,
+        "tuned_threshold": 0.378,
+        "test_precision_tuned": 0.7197,
+        "test_recall_tuned": 0.8424,
+        "test_f1_tuned": 0.7762,
+        "brier_score": 0.1524,
+        "log_loss": 0.4714,
+        "train_time_s": 54.24
+      },
+      {
+        "model": "HistGradientBoosting",
+        "cv_roc_auc_mean": 0.8612,
+        "cv_roc_auc_std": 0.0024,
+        "cv_pr_auc_mean": 0.842,
+        "test_roc_auc": 0.8622,
+        "test_roc_auc_ci95": [
+          0.8522,
+          0.8718
+        ],
+        "test_pr_auc": 0.8415,
+        "test_pr_auc_ci95": [
+          0.8268,
+          0.8556
+        ],
+        "test_accuracy_050": 0.7847,
+        "test_precision_050": 0.7846,
+        "test_recall_050": 0.7411,
+        "test_f1_050": 0.7622,
+        "tuned_threshold": 0.377,
+        "test_precision_tuned": 0.7241,
+        "test_recall_tuned": 0.8295,
+        "test_f1_tuned": 0.7732,
+        "brier_score": 0.15,
+        "log_loss": 0.4632,
+        "train_time_s": 22.64
+      }
+    ],
+    "best_model": "HistGradientBoosting",
+    "best_tuned_threshold": 0.377,
+    "confusion_matrix_050": [
+      [
+        2349,
+        506
+      ],
+      [
+        644,
+        1843
+      ]
+    ],
+    "confusion_matrix_tuned": [
+      [
+        2071,
+        784
+      ],
+      [
+        424,
+        2063
+      ]
+    ],
+    "top_permutation_importance": [
+      {
+        "feature": "opinion_seas_risk",
+        "importance_mean": 0.0603,
+        "importance_std": 0.0021
+      },
+      {
+        "feature": "opinion_seas_vacc_effective",
+        "importance_mean": 0.0491,
+        "importance_std": 0.0011
+      },
+      {
+        "feature": "doctor_recc_seasonal",
+        "importance_mean": 0.0469,
+        "importance_std": 0.0014
+      },
+      {
+        "feature": "age_group",
+        "importance_mean": 0.0307,
+        "importance_std": 0.0022
+      },
+      {
+        "feature": "opinion_seas_sick_from_vacc",
+        "importance_mean": 0.0096,
+        "importance_std": 0.0011
+      },
+      {
+        "feature": "health_insurance",
+        "importance_mean": 0.005,
+        "importance_std": 0.0008
+      },
+      {
+        "feature": "employment_industry",
+        "importance_mean": 0.004,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "health_worker",
+        "importance_mean": 0.004,
+        "importance_std": 0.0007
+      },
+      {
+        "feature": "education",
+        "importance_mean": 0.0016,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "doctor_recc_h1n1",
+        "importance_mean": 0.0011,
+        "importance_std": 0.0003
+      },
+      {
+        "feature": "opinion_h1n1_risk",
+        "importance_mean": 0.0009,
+        "importance_std": 0.0005
+      },
+      {
+        "feature": "rent_or_own",
+        "importance_mean": 0.0009,
+        "importance_std": 0.0004
+      },
+      {
+        "feature": "behavioral_touch_face",
+        "importance_mean": 0.0009,
+        "importance_std": 0.0001
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective",
+        "importance_mean": 0.0009,
+        "importance_std": 0.0001
+      },
+      {
+        "feature": "h1n1_knowledge",
+        "importance_mean": 0.0008,
+        "importance_std": 0.0006
+      }
+    ],
+    "lr_top_positive_odds_ratios": [
+      {
+        "feature": "employment_occupation_dcjcmpih",
+        "coef": 1.5195,
+        "odds_ratio": 4.57
+      },
+      {
+        "feature": "employment_industry_haxffmxo",
+        "coef": 1.5195,
+        "odds_ratio": 4.57
+      },
+      {
+        "feature": "doctor_recc_seasonal",
+        "coef": 1.3953,
+        "odds_ratio": 4.036
+      },
+      {
+        "feature": "opinion_seas_vacc_effective_5",
+        "coef": 1.0006,
+        "odds_ratio": 2.72
+      },
+      {
+        "feature": "opinion_seas_risk_5",
+        "coef": 0.9255,
+        "odds_ratio": 2.523
+      },
+      {
+        "feature": "age_group_65+ Years",
+        "coef": 0.8599,
+        "odds_ratio": 2.363
+      },
+      {
+        "feature": "opinion_seas_sick_from_vacc_1",
+        "coef": 0.741,
+        "odds_ratio": 2.098
+      },
+      {
+        "feature": "health_worker",
+        "coef": 0.6054,
+        "odds_ratio": 1.832
+      },
+      {
+        "feature": "employment_industry_msuufmds",
+        "coef": 0.5693,
+        "odds_ratio": 1.767
+      },
+      {
+        "feature": "health_insurance",
+        "coef": 0.5689,
+        "odds_ratio": 1.766
+      }
+    ],
+    "lr_top_negative_odds_ratios": [
+      {
+        "feature": "opinion_seas_risk_1",
+        "coef": -1.236,
+        "odds_ratio": 0.291
+      },
+      {
+        "feature": "opinion_seas_sick_from_vacc_3",
+        "coef": -1.081,
+        "odds_ratio": 0.339
+      },
+      {
+        "feature": "opinion_seas_vacc_effective_2",
+        "coef": -0.8761,
+        "odds_ratio": 0.416
+      },
+      {
+        "feature": "employment_occupation_qxajmpny",
+        "coef": -0.6959,
+        "odds_ratio": 0.499
+      },
+      {
+        "feature": "employment_industry_rucpziij",
+        "coef": -0.6387,
+        "odds_ratio": 0.528
+      },
+      {
+        "feature": "age_group_18 - 34 Years",
+        "coef": -0.621,
+        "odds_ratio": 0.537
+      },
+      {
+        "feature": "employment_industry_saaquncn",
+        "coef": -0.6117,
+        "odds_ratio": 0.542
+      },
+      {
+        "feature": "opinion_seas_vacc_effective_1",
+        "coef": -0.5766,
+        "odds_ratio": 0.562
+      }
+    ],
+    "error_slices": {
+      "age_group": [
+        {
+          "group": "18 - 34 Years",
+          "n": 1051,
+          "actual_rate_pct": 28.26,
+          "roc_auc": 0.8218,
+          "fn_rate_pct": 39.73,
+          "fp_rate_pct": 14.72,
+          "fn_count": 118,
+          "fp_count": 111
+        },
+        {
+          "group": "35 - 44 Years",
+          "n": 759,
+          "actual_rate_pct": 34.91,
+          "roc_auc": 0.8262,
+          "fn_rate_pct": 28.68,
+          "fp_rate_pct": 22.87,
+          "fn_count": 76,
+          "fp_count": 113
+        },
+        {
+          "group": "45 - 54 Years",
+          "n": 1043,
+          "actual_rate_pct": 40.17,
+          "roc_auc": 0.8667,
+          "fn_rate_pct": 20.29,
+          "fp_rate_pct": 21.63,
+          "fn_count": 85,
+          "fp_count": 135
+        },
+        {
+          "group": "55 - 64 Years",
+          "n": 1098,
+          "actual_rate_pct": 51.91,
+          "roc_auc": 0.8547,
+          "fn_rate_pct": 15.96,
+          "fp_rate_pct": 27.84,
+          "fn_count": 91,
+          "fp_count": 147
+        },
+        {
+          "group": "65+ Years",
+          "n": 1391,
+          "actual_rate_pct": 67.29,
+          "roc_auc": 0.8353,
+          "fn_rate_pct": 5.77,
+          "fp_rate_pct": 61.1,
+          "fn_count": 54,
+          "fp_count": 278
+        }
+      ],
+      "health_insurance_label": [
+        {
+          "group": "Insured",
+          "n": 2508,
+          "actual_rate_pct": 54.35,
+          "roc_auc": 0.8725,
+          "fn_rate_pct": 13.28,
+          "fp_rate_pct": 31.0,
+          "fn_count": 181,
+          "fp_count": 355
+        },
+        {
+          "group": "Uninsured",
+          "n": 317,
+          "actual_rate_pct": 21.77,
+          "roc_auc": 0.8184,
+          "fn_rate_pct": 37.68,
+          "fp_rate_pct": 14.11,
+          "fn_count": 26,
+          "fp_count": 35
+        },
+        {
+          "group": "Unknown",
+          "n": 2517,
+          "actual_rate_pct": 41.91,
+          "roc_auc": 0.8405,
+          "fn_rate_pct": 20.57,
+          "fp_rate_pct": 26.95,
+          "fn_count": 217,
+          "fp_count": 394
+        }
+      ],
+      "doc_recc_label": [
+        {
+          "group": "Missing",
+          "n": 448,
+          "actual_rate_pct": 33.04,
+          "roc_auc": 0.7798,
+          "fn_rate_pct": 34.46,
+          "fp_rate_pct": 29.67,
+          "fn_count": 51,
+          "fp_count": 89
+        },
+        {
+          "group": "Not Recommended",
+          "n": 3295,
+          "actual_rate_pct": 34.29,
+          "roc_auc": 0.835,
+          "fn_rate_pct": 28.5,
+          "fp_rate_pct": 19.77,
+          "fn_count": 322,
+          "fp_count": 428
+        },
+        {
+          "group": "Recommended",
+          "n": 1599,
+          "actual_rate_pct": 75.61,
+          "roc_auc": 0.8062,
+          "fn_rate_pct": 4.22,
+          "fp_rate_pct": 68.46,
+          "fn_count": 51,
+          "fp_count": 267
+        }
+      ],
+      "income_poverty_label": [
+        {
+          "group": "<= $75,000, Above Poverty",
+          "n": 2558,
+          "actual_rate_pct": 46.87,
+          "roc_auc": 0.8736,
+          "fn_rate_pct": 13.93,
+          "fp_rate_pct": 28.4,
+          "fn_count": 167,
+          "fp_count": 386
+        },
+        {
+          "group": "> $75,000",
+          "n": 1347,
+          "actual_rate_pct": 49.0,
+          "roc_auc": 0.8551,
+          "fn_rate_pct": 17.42,
+          "fp_rate_pct": 29.69,
+          "fn_count": 115,
+          "fp_count": 204
+        },
+        {
+          "group": "Below Poverty",
+          "n": 518,
+          "actual_rate_pct": 38.61,
+          "roc_auc": 0.8463,
+          "fn_rate_pct": 26.5,
+          "fp_rate_pct": 21.07,
+          "fn_count": 53,
+          "fp_count": 67
+        },
+        {
+          "group": "Unknown",
+          "n": 919,
+          "actual_rate_pct": 46.57,
+          "roc_auc": 0.8478,
+          "fn_rate_pct": 20.79,
+          "fp_rate_pct": 25.87,
+          "fn_count": 89,
+          "fp_count": 127
+        }
+      ],
+      "race": [
+        {
+          "group": "Black",
+          "n": 425,
+          "actual_rate_pct": 40.0,
+          "roc_auc": 0.8325,
+          "fn_rate_pct": 20.59,
+          "fp_rate_pct": 25.88,
+          "fn_count": 35,
+          "fp_count": 66
+        },
+        {
+          "group": "Hispanic",
+          "n": 358,
+          "actual_rate_pct": 34.36,
+          "roc_auc": 0.8418,
+          "fn_rate_pct": 29.27,
+          "fp_rate_pct": 19.57,
+          "fn_count": 36,
+          "fp_count": 46
+        },
+        {
+          "group": "Other or Multiple",
+          "n": 336,
+          "actual_rate_pct": 40.18,
+          "roc_auc": 0.8258,
+          "fn_rate_pct": 28.89,
+          "fp_rate_pct": 21.89,
+          "fn_count": 39,
+          "fp_count": 44
+        },
+        {
+          "group": "White",
+          "n": 4223,
+          "actual_rate_pct": 48.76,
+          "roc_auc": 0.8672,
+          "fn_rate_pct": 15.25,
+          "fp_rate_pct": 29.02,
+          "fn_count": 314,
+          "fp_count": 628
+        }
+      ]
+    },
+    "error_profile": {
+      "TP": {
+        "n": 2063,
+        "doc_recc_pct": 58.9,
+        "avg_eff": 4.59,
+        "avg_risk": 3.51,
+        "insured_missing_pct": 40.6
+      },
+      "FN": {
+        "n": 424,
+        "doc_recc_pct": 13.7,
+        "avg_eff": 3.64,
+        "avg_risk": 2.22,
+        "insured_missing_pct": 51.2
+      },
+      "FP": {
+        "n": 784,
+        "doc_recc_pct": 38.4,
+        "avg_eff": 4.35,
+        "avg_risk": 3.08,
+        "insured_missing_pct": 50.3
+      },
+      "TN": {
+        "n": 2071,
+        "doc_recc_pct": 6.6,
+        "avg_eff": 3.36,
+        "avg_risk": 1.86,
+        "insured_missing_pct": 51.6
+      }
+    }
+  },
+  "notes": {
+    "split_strategy": "80/20 stratified train_test_split per target (random_state=42) BEFORE fitting preprocessing.",
+    "leakage_guard": "Both respondent_id and the alternate vaccine target are strictly excluded from every feature set.",
+    "threshold_selection": "Optimal F1 threshold selected strictly from 5-fold out-of-fold probabilities on training set.",
+    "opinion_coding": "Ratings 1-5 include 3 = 'Don't know', so one-hot encoding is ablated against numeric ordinal encoding in CV."
+  }
+}

@@ -1,0 +1,7 @@
+vaccine_type,recommendation_status,respondents,share_of_total_pct,vaccinated_n,uptake_pct
+H1N1,Missing / Not Reported,2160,8.09,185,8.56
+H1N1,No,19139,71.66,2610,13.64
+H1N1,Yes,5408,20.25,2879,53.24
+Seasonal,Missing / Not Reported,2160,8.09,761,35.23
+Seasonal,No,16453,61.61,5697,34.63
+Seasonal,Yes,8094,30.31,5977,73.84

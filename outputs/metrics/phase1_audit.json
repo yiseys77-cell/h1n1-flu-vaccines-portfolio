@@ -1,0 +1,208 @@
+{
+  "rows": 26707,
+  "columns": 38,
+  "duplicate_respondent_id": 0,
+  "duplicate_feature_rows": 0,
+  "target_nulls": {
+    "h1n1_vaccine": 0,
+    "seasonal_vaccine": 0
+  },
+  "rows_if_drop_all_nulls": 6437,
+  "pct_lost_if_drop_all_nulls": 75.9,
+  "rows_complete_ins_ind_occ": 7353,
+  "pct_lost_if_drop_ins_ind_occ": 72.47,
+  "doctor_recc_missing_identical": true,
+  "doctor_recc_missing_count": 2160,
+  "doctor_recc_missing_pct": 8.09,
+  "census_msa_standardized": {
+    "MSA, Not Principle  City": "MSA, Not Principal City",
+    "MSA, Principle City": "MSA, Principal City"
+  },
+  "kpi_overview": {
+    "total_respondents": 26707.0,
+    "h1n1_vaccinated_n": 5674.0,
+    "h1n1_uptake_pct": 21.25,
+    "seasonal_vaccinated_n": 12435.0,
+    "seasonal_uptake_pct": 46.56,
+    "both_vaccinated_n": 4697.0,
+    "dual_uptake_pct": 17.59,
+    "any_vaccinated_n": 13412.0,
+    "any_uptake_pct": 50.22,
+    "doc_recc_h1n1_pct_known": 22.03,
+    "doc_recc_seasonal_pct_known": 32.97,
+    "doc_recc_missing_pct": 8.09,
+    "health_insurance_missing_pct": 45.96
+  },
+  "dual_uptake_matrix": [
+    {
+      "uptake_group": "Neither",
+      "h1n1_vaccine": 0,
+      "seasonal_vaccine": 0,
+      "respondents": 13295,
+      "pct_of_total": 49.78
+    },
+    {
+      "uptake_group": "Seasonal Only",
+      "h1n1_vaccine": 0,
+      "seasonal_vaccine": 1,
+      "respondents": 7738,
+      "pct_of_total": 28.97
+    },
+    {
+      "uptake_group": "Both Vaccines",
+      "h1n1_vaccine": 1,
+      "seasonal_vaccine": 1,
+      "respondents": 4697,
+      "pct_of_total": 17.59
+    },
+    {
+      "uptake_group": "H1N1 Only",
+      "h1n1_vaccine": 1,
+      "seasonal_vaccine": 0,
+      "respondents": 977,
+      "pct_of_total": 3.66
+    }
+  ],
+  "missingness_top10": [
+    {
+      "column_name": "employment_occupation",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 23,
+      "missing_count": 13470,
+      "missing_pct": 50.44,
+      "missing_bucket": "High (>20%)",
+      "h1n1_rate_when_missing_pct": 20.89,
+      "h1n1_rate_when_observed_pct": 21.61,
+      "seasonal_rate_when_missing_pct": 50.84,
+      "seasonal_rate_when_observed_pct": 42.21,
+      "missing_strategy": "Unknown / Not Applicable (~50.4% missing)"
+    },
+    {
+      "column_name": "employment_industry",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 21,
+      "missing_count": 13330,
+      "missing_pct": 49.91,
+      "missing_bucket": "High (>20%)",
+      "h1n1_rate_when_missing_pct": 20.79,
+      "h1n1_rate_when_observed_pct": 21.7,
+      "seasonal_rate_when_missing_pct": 50.81,
+      "seasonal_rate_when_observed_pct": 42.33,
+      "missing_strategy": "Unknown / Not Applicable (~49.9% missing)"
+    },
+    {
+      "column_name": "health_insurance",
+      "logical_group": "Doctor Rec & Clinical",
+      "dtype": "float64",
+      "unique_non_null": 2,
+      "missing_count": 12274,
+      "missing_pct": 45.96,
+      "missing_bucket": "High (>20%)",
+      "h1n1_rate_when_missing_pct": 11.28,
+      "h1n1_rate_when_observed_pct": 29.72,
+      "seasonal_rate_when_missing_pct": 42.41,
+      "seasonal_rate_when_observed_pct": 50.09,
+      "missing_strategy": "Explicit Unknown / Not Reported bucket (~46% missing)"
+    },
+    {
+      "column_name": "income_poverty",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 3,
+      "missing_count": 4423,
+      "missing_pct": 16.56,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 18.9,
+      "h1n1_rate_when_observed_pct": 21.71,
+      "seasonal_rate_when_missing_pct": 44.83,
+      "seasonal_rate_when_observed_pct": 46.9,
+      "missing_strategy": "Unknown / Not Reported bucket (~16.6% missing)"
+    },
+    {
+      "column_name": "doctor_recc_h1n1",
+      "logical_group": "Doctor Rec & Clinical",
+      "dtype": "float64",
+      "unique_non_null": 2,
+      "missing_count": 2160,
+      "missing_pct": 8.09,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 8.56,
+      "h1n1_rate_when_observed_pct": 22.36,
+      "seasonal_rate_when_missing_pct": 35.23,
+      "seasonal_rate_when_observed_pct": 47.56,
+      "missing_strategy": "Keep Missing bucket in SQL; indicator + impute in ML"
+    },
+    {
+      "column_name": "doctor_recc_seasonal",
+      "logical_group": "Doctor Rec & Clinical",
+      "dtype": "float64",
+      "unique_non_null": 2,
+      "missing_count": 2160,
+      "missing_pct": 8.09,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 8.56,
+      "h1n1_rate_when_observed_pct": 22.36,
+      "seasonal_rate_when_missing_pct": 35.23,
+      "seasonal_rate_when_observed_pct": 47.56,
+      "missing_strategy": "Keep Missing bucket in SQL; indicator + impute in ML"
+    },
+    {
+      "column_name": "rent_or_own",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 2,
+      "missing_count": 2042,
+      "missing_pct": 7.65,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 19.39,
+      "h1n1_rate_when_observed_pct": 21.4,
+      "seasonal_rate_when_missing_pct": 41.92,
+      "seasonal_rate_when_observed_pct": 46.95,
+      "missing_strategy": "Unknown / Not Reported bucket"
+    },
+    {
+      "column_name": "employment_status",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 3,
+      "missing_count": 1463,
+      "missing_pct": 5.48,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 18.52,
+      "h1n1_rate_when_observed_pct": 21.4,
+      "seasonal_rate_when_missing_pct": 38.76,
+      "seasonal_rate_when_observed_pct": 47.01,
+      "missing_strategy": "Unknown / Not Reported bucket"
+    },
+    {
+      "column_name": "education",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 4,
+      "missing_count": 1407,
+      "missing_pct": 5.27,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 18.55,
+      "h1n1_rate_when_observed_pct": 21.4,
+      "seasonal_rate_when_missing_pct": 38.52,
+      "seasonal_rate_when_observed_pct": 47.01,
+      "missing_strategy": "Unknown / Not Reported bucket"
+    },
+    {
+      "column_name": "marital_status",
+      "logical_group": "Demographics & Household",
+      "dtype": "str",
+      "unique_non_null": 2,
+      "missing_count": 1408,
+      "missing_pct": 5.27,
+      "missing_bucket": "Moderate (5-20%)",
+      "h1n1_rate_when_missing_pct": 18.18,
+      "h1n1_rate_when_observed_pct": 21.42,
+      "seasonal_rate_when_missing_pct": 38.92,
+      "seasonal_rate_when_observed_pct": 46.99,
+      "missing_strategy": "Unknown / Not Reported bucket"
+    }
+  ]
+}

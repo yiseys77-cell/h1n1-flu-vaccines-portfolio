@@ -1,0 +1,703 @@
+{
+  "q1_doctor_recommendation": {
+    "h1n1_by_recc": {
+      "No": {
+        "n": 19139,
+        "uptake_pct": 13.64
+      },
+      "Yes": {
+        "n": 5408,
+        "uptake_pct": 53.24
+      },
+      "Missing / Not Reported": {
+        "n": 2160,
+        "uptake_pct": 8.56
+      }
+    },
+    "seasonal_by_recc": {
+      "No": {
+        "n": 16453,
+        "uptake_pct": 34.63
+      },
+      "Yes": {
+        "n": 8094,
+        "uptake_pct": 73.84
+      },
+      "Missing / Not Reported": {
+        "n": 2160,
+        "uptake_pct": 35.23
+      }
+    },
+    "h1n1_lift_pp": 39.6,
+    "h1n1_relative_risk": 3.9,
+    "seasonal_lift_pp": 39.22,
+    "seasonal_relative_risk": 2.13,
+    "care_gaps": [
+      {
+        "group": "Chronic Med Condition",
+        "respondents": 7290,
+        "known_recc_n": 6768,
+        "no_h1n1_recc_count": 4565,
+        "no_h1n1_recc_pct": 67.45,
+        "no_seasonal_recc_count": 3448,
+        "no_seasonal_recc_pct": 50.95,
+        "h1n1_uptake_pct": 27.54,
+        "seasonal_uptake_pct": 60.36
+      },
+      {
+        "group": "Child < 6 Months Contact",
+        "respondents": 2138,
+        "known_recc_n": 2001,
+        "no_h1n1_recc_count": 1340,
+        "no_h1n1_recc_pct": 66.97,
+        "no_seasonal_recc_count": 1224,
+        "no_seasonal_recc_pct": 61.17,
+        "h1n1_uptake_pct": 30.5,
+        "seasonal_uptake_pct": 48.83
+      },
+      {
+        "group": "Age 65+ Years",
+        "respondents": 6843,
+        "known_recc_n": 6218,
+        "no_h1n1_recc_count": 4828,
+        "no_h1n1_recc_pct": 77.65,
+        "no_seasonal_recc_count": 3438,
+        "no_seasonal_recc_pct": 55.29,
+        "h1n1_uptake_pct": 22.67,
+        "seasonal_uptake_pct": 67.37
+      },
+      {
+        "group": "Chronic + Age 65+",
+        "respondents": 2730,
+        "known_recc_n": 2500,
+        "no_h1n1_recc_count": 1763,
+        "no_h1n1_recc_pct": 70.52,
+        "no_seasonal_recc_count": 1157,
+        "no_seasonal_recc_pct": 46.28,
+        "h1n1_uptake_pct": 26.81,
+        "seasonal_uptake_pct": 73.99
+      },
+      {
+        "group": "Uninsured (Known)",
+        "respondents": 1736,
+        "known_recc_n": 1697,
+        "no_h1n1_recc_count": 1414,
+        "no_h1n1_recc_pct": 83.32,
+        "no_seasonal_recc_count": 1367,
+        "no_seasonal_recc_pct": 80.55,
+        "h1n1_uptake_pct": 14.75,
+        "seasonal_uptake_pct": 22.93
+      },
+      {
+        "group": "Overall Population",
+        "respondents": 26707,
+        "known_recc_n": 24547,
+        "no_h1n1_recc_count": 19139,
+        "no_h1n1_recc_pct": 77.97,
+        "no_seasonal_recc_count": 16453,
+        "no_seasonal_recc_pct": 67.03,
+        "h1n1_uptake_pct": 21.25,
+        "seasonal_uptake_pct": 46.56
+      }
+    ]
+  },
+  "q2_perceptions": {
+    "Perceived Effectiveness": {
+      "h1n1_pct_by_rating": {
+        "1": 4.74,
+        "2": 5.11,
+        "3": 10.57,
+        "4": 17.64,
+        "5": 40.48
+      },
+      "seasonal_pct_by_rating": {
+        "1": 15.81,
+        "2": 14.55,
+        "3": 27.96,
+        "4": 37.63,
+        "5": 70.47
+      }
+    },
+    "Perceived Illness Risk": {
+      "h1n1_pct_by_rating": {
+        "1": 8.83,
+        "2": 16.8,
+        "3": 17.37,
+        "4": 39.21,
+        "5": 51.09
+      },
+      "seasonal_pct_by_rating": {
+        "1": 20.94,
+        "2": 37.31,
+        "3": 55.69,
+        "4": 66.34,
+        "5": 74.48
+      }
+    },
+    "Fear of Side Effects": {
+      "h1n1_pct_by_rating": {
+        "1": 20.46,
+        "2": 17.32,
+        "3": 8.11,
+        "4": 26.43,
+        "5": 28.03
+      },
+      "seasonal_pct_by_rating": {
+        "1": 51.29,
+        "2": 42.47,
+        "3": 18.09,
+        "4": 45.96,
+        "5": 38.47
+      }
+    }
+  },
+  "q3_behaviors_health_workers": {
+    "complete_behavior_n": 26146,
+    "behavior_index_table": [
+      {
+        "score": 0,
+        "n": 2051,
+        "h1n1_pct": 12.04,
+        "seasonal_pct": 29.25
+      },
+      {
+        "score": 1,
+        "n": 2592,
+        "h1n1_pct": 16.28,
+        "seasonal_pct": 36.65
+      },
+      {
+        "score": 2,
+        "n": 4438,
+        "h1n1_pct": 20.73,
+        "seasonal_pct": 43.31
+      },
+      {
+        "score": 3,
+        "n": 7138,
+        "h1n1_pct": 22.79,
+        "seasonal_pct": 49.55
+      },
+      {
+        "score": 4,
+        "n": 4240,
+        "h1n1_pct": 22.78,
+        "seasonal_pct": 51.08
+      },
+      {
+        "score": 5,
+        "n": 4482,
+        "h1n1_pct": 23.03,
+        "seasonal_pct": 52.34
+      },
+      {
+        "score": 6,
+        "n": 1034,
+        "h1n1_pct": 28.43,
+        "seasonal_pct": 53.38
+      },
+      {
+        "score": 7,
+        "n": 171,
+        "h1n1_pct": 33.33,
+        "seasonal_pct": 47.37
+      }
+    ],
+    "spearman_h1n1": {
+      "rho": 0.0747,
+      "p_value": 1.2110219450192823e-33
+    },
+    "spearman_seasonal": {
+      "rho": 0.1239,
+      "p_value": 5.0842293613374165e-90
+    },
+    "individual_behaviors": [
+      {
+        "behavior": "behavioral_wash_hands",
+        "label": "Wash Hands",
+        "prevalence_pct": 82.56,
+        "h1n1_yes_pct": 22.66,
+        "h1n1_no_pct": 14.6,
+        "h1n1_lift_pp": 8.06,
+        "seasonal_yes_pct": 49.14,
+        "seasonal_no_pct": 34.37,
+        "seasonal_lift_pp": 14.78
+      },
+      {
+        "behavior": "behavioral_touch_face",
+        "label": "Avoid Touch Face",
+        "prevalence_pct": 67.73,
+        "h1n1_yes_pct": 23.3,
+        "h1n1_no_pct": 17.03,
+        "h1n1_lift_pp": 6.27,
+        "seasonal_yes_pct": 50.69,
+        "seasonal_no_pct": 37.86,
+        "seasonal_lift_pp": 12.83
+      },
+      {
+        "behavior": "behavioral_avoidance",
+        "label": "Avoid Sick People",
+        "prevalence_pct": 72.56,
+        "h1n1_yes_pct": 22.49,
+        "h1n1_no_pct": 18.11,
+        "h1n1_lift_pp": 4.37,
+        "seasonal_yes_pct": 48.89,
+        "seasonal_no_pct": 40.35,
+        "seasonal_lift_pp": 8.54
+      },
+      {
+        "behavior": "behavioral_large_gatherings",
+        "label": "Skip Large Gatherings",
+        "prevalence_pct": 35.86,
+        "h1n1_yes_pct": 22.24,
+        "h1n1_no_pct": 20.72,
+        "h1n1_lift_pp": 1.52,
+        "seasonal_yes_pct": 50.82,
+        "seasonal_no_pct": 44.16,
+        "seasonal_lift_pp": 6.66
+      },
+      {
+        "behavior": "behavioral_outside_home",
+        "label": "Limit Outside Contact",
+        "prevalence_pct": 33.73,
+        "h1n1_yes_pct": 22.51,
+        "h1n1_no_pct": 20.63,
+        "h1n1_lift_pp": 1.88,
+        "seasonal_yes_pct": 50.3,
+        "seasonal_no_pct": 44.65,
+        "seasonal_lift_pp": 5.65
+      },
+      {
+        "behavior": "behavioral_face_mask",
+        "label": "Bought Face Mask",
+        "prevalence_pct": 6.9,
+        "h1n1_yes_pct": 31.83,
+        "h1n1_no_pct": 20.45,
+        "h1n1_lift_pp": 11.38,
+        "seasonal_yes_pct": 55.73,
+        "seasonal_no_pct": 45.87,
+        "seasonal_lift_pp": 9.86
+      },
+      {
+        "behavior": "behavioral_antiviral_meds",
+        "label": "Antiviral Meds",
+        "prevalence_pct": 4.88,
+        "h1n1_yes_pct": 28.52,
+        "h1n1_no_pct": 20.82,
+        "h1n1_lift_pp": 7.7,
+        "seasonal_yes_pct": 47.89,
+        "seasonal_no_pct": 46.43,
+        "seasonal_lift_pp": 1.45
+      }
+    ],
+    "health_worker_summary": {
+      "Non-Healthcare Worker": {
+        "n": 23004,
+        "h1n1_pct": 18.88,
+        "seasonal_pct": 44.56,
+        "both_pct": 15.3
+      },
+      "Healthcare Worker": {
+        "n": 2899,
+        "h1n1_pct": 40.95,
+        "seasonal_pct": 64.71,
+        "both_pct": 36.84
+      },
+      "Unknown / Not Reported": {
+        "n": 804,
+        "h1n1_pct": 17.91,
+        "seasonal_pct": 38.31,
+        "both_pct": 13.56
+      }
+    }
+  },
+  "q4_equity_demographics": {
+    "age_group": [
+      {
+        "category": "18 - 34 Years",
+        "n": 5215,
+        "h1n1_pct": 19.0,
+        "seasonal_pct": 28.46
+      },
+      {
+        "category": "35 - 44 Years",
+        "n": 3848,
+        "h1n1_pct": 19.78,
+        "seasonal_pct": 36.25
+      },
+      {
+        "category": "45 - 54 Years",
+        "n": 5238,
+        "h1n1_pct": 19.47,
+        "seasonal_pct": 40.13
+      },
+      {
+        "category": "55 - 64 Years",
+        "n": 5563,
+        "h1n1_pct": 24.29,
+        "seasonal_pct": 51.12
+      },
+      {
+        "category": "65+ Years",
+        "n": 6843,
+        "h1n1_pct": 22.67,
+        "seasonal_pct": 67.37
+      }
+    ],
+    "education": [
+      {
+        "category": "< 12 Years",
+        "n": 2363,
+        "h1n1_pct": 16.72,
+        "seasonal_pct": 40.12
+      },
+      {
+        "category": "12 Years",
+        "n": 5797,
+        "h1n1_pct": 18.48,
+        "seasonal_pct": 44.82
+      },
+      {
+        "category": "Some College",
+        "n": 7043,
+        "h1n1_pct": 20.79,
+        "seasonal_pct": 45.19
+      },
+      {
+        "category": "College Graduate",
+        "n": 10097,
+        "h1n1_pct": 24.59,
+        "seasonal_pct": 51.14
+      },
+      {
+        "category": "Unknown / Not Reported",
+        "n": 1407,
+        "h1n1_pct": 18.55,
+        "seasonal_pct": 38.52
+      }
+    ],
+    "income_poverty": [
+      {
+        "category": "Below Poverty",
+        "n": 2697,
+        "h1n1_pct": 19.13,
+        "seasonal_pct": 36.26
+      },
+      {
+        "category": "<= $75,000, Above Poverty",
+        "n": 12777,
+        "h1n1_pct": 20.34,
+        "seasonal_pct": 47.67
+      },
+      {
+        "category": "> $75,000",
+        "n": 6810,
+        "h1n1_pct": 25.3,
+        "seasonal_pct": 49.68
+      },
+      {
+        "category": "Unknown / Not Reported",
+        "n": 4423,
+        "h1n1_pct": 18.9,
+        "seasonal_pct": 44.83
+      }
+    ],
+    "health_insurance_label": [
+      {
+        "category": "Uninsured",
+        "n": 1736,
+        "h1n1_pct": 14.75,
+        "seasonal_pct": 22.93
+      },
+      {
+        "category": "Unknown / Not Reported",
+        "n": 12274,
+        "h1n1_pct": 11.28,
+        "seasonal_pct": 42.41
+      },
+      {
+        "category": "Insured",
+        "n": 12697,
+        "h1n1_pct": 31.77,
+        "seasonal_pct": 53.8
+      }
+    ],
+    "census_msa": [
+      {
+        "category": "Non-MSA",
+        "n": 7198,
+        "h1n1_pct": 21.2,
+        "seasonal_pct": 45.82
+      },
+      {
+        "category": "MSA, Not Principal City",
+        "n": 11645,
+        "h1n1_pct": 21.19,
+        "seasonal_pct": 47.82
+      },
+      {
+        "category": "MSA, Principal City",
+        "n": 7864,
+        "h1n1_pct": 21.38,
+        "seasonal_pct": 45.37
+      }
+    ],
+    "hhs_geo_region": [
+      {
+        "category": "dqpwygqj",
+        "n": 1126,
+        "h1n1_pct": 17.14,
+        "seasonal_pct": 43.43
+      },
+      {
+        "category": "lzgpxyit",
+        "n": 4297,
+        "h1n1_pct": 18.01,
+        "seasonal_pct": 45.33
+      },
+      {
+        "category": "kbazzjca",
+        "n": 2858,
+        "h1n1_pct": 19.84,
+        "seasonal_pct": 48.15
+      },
+      {
+        "category": "fpwskwrf",
+        "n": 3265,
+        "h1n1_pct": 20.15,
+        "seasonal_pct": 47.41
+      },
+      {
+        "category": "lrircsnp",
+        "n": 2078,
+        "h1n1_pct": 21.03,
+        "seasonal_pct": 41.34
+      },
+      {
+        "category": "atmpeygn",
+        "n": 2033,
+        "h1n1_pct": 21.74,
+        "seasonal_pct": 49.29
+      },
+      {
+        "category": "qufhixun",
+        "n": 3102,
+        "h1n1_pct": 22.24,
+        "seasonal_pct": 46.84
+      },
+      {
+        "category": "mlyzmhmf",
+        "n": 2243,
+        "h1n1_pct": 23.05,
+        "seasonal_pct": 44.94
+      },
+      {
+        "category": "oxchjgsf",
+        "n": 2859,
+        "h1n1_pct": 23.08,
+        "seasonal_pct": 46.83
+      },
+      {
+        "category": "bhuqouqj",
+        "n": 2846,
+        "h1n1_pct": 25.86,
+        "seasonal_pct": 49.65
+      }
+    ],
+    "race": [
+      {
+        "category": "Black",
+        "n": 2118,
+        "h1n1_pct": 14.87,
+        "seasonal_pct": 34.99
+      },
+      {
+        "category": "Hispanic",
+        "n": 1755,
+        "h1n1_pct": 20.8,
+        "seasonal_pct": 33.96
+      },
+      {
+        "category": "Other or Multiple",
+        "n": 1612,
+        "h1n1_pct": 21.65,
+        "seasonal_pct": 42.0
+      },
+      {
+        "category": "White",
+        "n": 21222,
+        "h1n1_pct": 21.89,
+        "seasonal_pct": 49.1
+      }
+    ],
+    "sex": [
+      {
+        "category": "Female",
+        "n": 15858,
+        "h1n1_pct": 21.94,
+        "seasonal_pct": 49.74
+      },
+      {
+        "category": "Male",
+        "n": 10849,
+        "h1n1_pct": 20.22,
+        "seasonal_pct": 41.91
+      }
+    ]
+  },
+  "q5_dual_uptake": {
+    "counts": {
+      "neither": 13295,
+      "seasonal_only": 7738,
+      "h1n1_only": 977,
+      "both": 4697
+    },
+    "pct": {
+      "neither": 49.78,
+      "seasonal_only": 28.97,
+      "h1n1_only": 3.66,
+      "both": 17.59
+    },
+    "p_h1n1_given_seasonal_pct": 37.77,
+    "p_h1n1_given_no_seasonal_pct": 6.85,
+    "p_seasonal_given_h1n1_pct": 82.78,
+    "p_seasonal_given_no_h1n1_pct": 36.79,
+    "phi_coefficient": 0.3771,
+    "chi2": 3796.86
+  },
+  "cramers_v_top12": {
+    "h1n1_vaccine": [
+      {
+        "feature": "doctor_recc_h1n1_label",
+        "cramers_v": 0.3954,
+        "p_value": 0.0
+      },
+      {
+        "feature": "opinion_h1n1_risk_label",
+        "cramers_v": 0.3263,
+        "p_value": 0.0
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_label",
+        "cramers_v": 0.3014,
+        "p_value": 0.0
+      },
+      {
+        "feature": "opinion_seas_risk_label",
+        "cramers_v": 0.2565,
+        "p_value": 0.0
+      },
+      {
+        "feature": "health_insurance_label",
+        "cramers_v": 0.2457,
+        "p_value": 0.0
+      },
+      {
+        "feature": "doctor_recc_seasonal_label",
+        "cramers_v": 0.2245,
+        "p_value": 2.32963999175483e-293
+      },
+      {
+        "feature": "opinion_seas_vacc_effective_label",
+        "cramers_v": 0.1946,
+        "p_value": 1.5137532607602017e-217
+      },
+      {
+        "feature": "health_worker_label",
+        "cramers_v": 0.1679,
+        "p_value": 1.3041635021726631e-164
+      },
+      {
+        "feature": "h1n1_concern_label",
+        "cramers_v": 0.1221,
+        "p_value": 8.342432107498597e-86
+      },
+      {
+        "feature": "h1n1_knowledge_label",
+        "cramers_v": 0.1214,
+        "p_value": 1.0725651692607846e-85
+      },
+      {
+        "feature": "opinion_h1n1_sick_from_vacc_label",
+        "cramers_v": 0.0971,
+        "p_value": 1.8256727484793057e-53
+      },
+      {
+        "feature": "chronic_med_condition_label",
+        "cramers_v": 0.094,
+        "p_value": 2.2958784153370595e-52
+      }
+    ],
+    "seasonal_vaccine": [
+      {
+        "feature": "opinion_seas_vacc_effective_label",
+        "cramers_v": 0.3972,
+        "p_value": 0.0
+      },
+      {
+        "feature": "opinion_seas_risk_label",
+        "cramers_v": 0.3889,
+        "p_value": 0.0
+      },
+      {
+        "feature": "doctor_recc_seasonal_label",
+        "cramers_v": 0.3606,
+        "p_value": 0.0
+      },
+      {
+        "feature": "age_group",
+        "cramers_v": 0.2852,
+        "p_value": 0.0
+      },
+      {
+        "feature": "opinion_h1n1_risk_label",
+        "cramers_v": 0.2207,
+        "p_value": 4.0830744142142836e-280
+      },
+      {
+        "feature": "opinion_h1n1_vacc_effective_label",
+        "cramers_v": 0.2148,
+        "p_value": 2.281821965957682e-265
+      },
+      {
+        "feature": "doctor_recc_h1n1_label",
+        "cramers_v": 0.202,
+        "p_value": 8.442726170206172e-238
+      },
+      {
+        "feature": "chronic_med_condition_label",
+        "cramers_v": 0.1695,
+        "p_value": 8.229850197613062e-168
+      },
+      {
+        "feature": "health_insurance_label",
+        "cramers_v": 0.1665,
+        "p_value": 7.704454083090462e-162
+      },
+      {
+        "feature": "h1n1_concern_label",
+        "cramers_v": 0.1569,
+        "p_value": 6.504106626877069e-142
+      },
+      {
+        "feature": "employment_status",
+        "cramers_v": 0.1552,
+        "p_value": 9.20553860753749e-140
+      },
+      {
+        "feature": "health_worker_label",
+        "cramers_v": 0.1285,
+        "p_value": 6.988564577166223e-97
+      }
+    ]
+  },
+  "strategic_segments": {
+    "seasonal_only_total": 7738,
+    "seasonal_only_no_h1n1_doc_recc": 5997,
+    "seasonal_only_no_h1n1_doc_recc_pct": 77.5,
+    "high_risk_total": 8833,
+    "high_risk_known_doc_recc_n": 8215,
+    "high_risk_no_h1n1_doc_recc_n": 5564,
+    "high_risk_no_h1n1_doc_recc_pct": 67.73
+  }
+}

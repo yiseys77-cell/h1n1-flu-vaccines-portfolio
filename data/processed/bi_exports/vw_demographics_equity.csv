@@ -1,0 +1,44 @@
+dimension,category,respondents,h1n1_uptake_pct,seasonal_uptake_pct,dual_uptake_pct,doc_recc_h1n1_pct
+age_group,18 - 34 Years,5215,19.0,28.46,13.04,21.75
+age_group,35 - 44 Years,3848,19.78,36.25,15.18,22.13
+age_group,45 - 54 Years,5238,19.47,40.13,16.06,20.33
+age_group,55 - 64 Years,5563,24.29,51.12,21.39,23.44
+age_group,65+ Years,6843,22.67,67.37,20.49,22.35
+education,12 Years,5797,18.48,44.82,14.71,20.25
+education,< 12 Years,2363,16.72,40.12,12.36,20.08
+education,College Graduate,10097,24.59,51.14,21.07,22.89
+education,Some College,7043,20.79,45.19,17.48,23.28
+education,Unknown / Not Reported,1407,18.55,38.52,13.79,20.0
+income_poverty,"<= $75,000, Above Poverty",12777,20.34,47.67,17.05,21.61
+income_poverty,"> $75,000",6810,25.3,49.68,21.62,23.52
+income_poverty,Below Poverty,2697,19.13,36.26,13.98,23.55
+income_poverty,Unknown / Not Reported,4423,18.9,44.83,15.15,19.91
+race,Black,2118,14.87,34.99,10.29,22.91
+race,Hispanic,1755,20.8,33.96,13.45,24.25
+race,Other or Multiple,1612,21.65,42.0,16.81,23.07
+race,White,21222,21.89,49.1,18.72,21.68
+sex,Female,15858,21.94,49.74,18.37,23.48
+sex,Male,10849,20.22,41.91,16.44,19.9
+census_msa,"MSA, Not Principal City",11645,21.19,47.82,17.66,22.23
+census_msa,"MSA, Principal City",7864,21.38,45.37,17.27,22.33
+census_msa,Non-MSA,7198,21.2,45.82,17.82,21.39
+hhs_geo_region,atmpeygn,2033,21.74,49.29,18.64,21.64
+hhs_geo_region,bhuqouqj,2846,25.86,49.65,21.64,28.57
+hhs_geo_region,dqpwygqj,1126,17.14,43.43,14.03,19.34
+hhs_geo_region,fpwskwrf,3265,20.15,47.41,16.32,22.14
+hhs_geo_region,kbazzjca,2858,19.84,48.15,16.76,21.41
+hhs_geo_region,lrircsnp,2078,21.03,41.34,16.84,20.74
+hhs_geo_region,lzgpxyit,4297,18.01,45.33,14.59,19.15
+hhs_geo_region,mlyzmhmf,2243,23.05,44.94,18.72,22.52
+hhs_geo_region,oxchjgsf,2859,23.08,46.83,19.94,22.29
+hhs_geo_region,qufhixun,3102,22.24,46.84,18.21,21.94
+marital_status,Married,13555,23.37,49.42,19.77,23.12
+marital_status,Not Married,11744,19.16,44.18,15.54,21.02
+marital_status,Unknown / Not Reported,1408,18.18,38.92,13.64,19.66
+rent_or_own,Own,18736,22.2,50.07,18.91,22.2
+rent_or_own,Rent,5929,18.87,37.06,14.17,22.12
+rent_or_own,Unknown / Not Reported,2042,19.39,41.92,15.38,20.09
+employment_status,Employed,13560,21.56,42.19,17.66,20.98
+employment_status,Not in Labor Force,10231,21.92,55.79,18.84,24.12
+employment_status,Unemployed,1453,16.31,30.21,11.63,19.13
+employment_status,Unknown / Not Reported,1463,18.52,38.76,14.01,20.1
